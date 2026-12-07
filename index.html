@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>看见金融 · DSC6013 逐题可视化</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <link rel="stylesheet" href="study-buddy.css">
+  <script src="assets/katex/katex.min.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="diagrams.js" defer></script>
+  <script src="study_features.js" defer></script>
+  <script src="math_rendering.js" defer></script>
+  <script src="focused_labs.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="study-buddy.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <button type="button" id="close-sidebar" aria-label="收起目录">×</button>
+    <a class="brand" href="#Q1-1"><span class="brand-mark"><img src="assets/study-buddy-cutout.png" width="42" height="42" alt=""></span><span>看见金融<small>THE VISUAL FINANCE NOTEBOOK</small></span></a>
+    <div class="course-badge">DSC 6013 <span>REFERENCE MATERIALS</span></div>
+    <p class="sidebar-intro">先看懂图，再理解公式。<br>不用着急，一次弄懂一道题就好。</p>
+    <label class="search-label" for="search">搜索题目 / 概念</label>
+    <div class="search-box"><span>⌕</span><input id="search" placeholder="试试：凸性、Q4-5、LGD" autocomplete="off"></div>
+    <nav id="navigation" aria-label="逐题目录"></nav>
+    <section class="study-buddy" aria-label="吉伊陪学">
+      <div class="buddy-bubble" id="buddy-bubble"><b>吉伊陪你学</b><p id="buddy-message" aria-live="polite">不用着急，一次弄懂一道题就好。</p><div class="buddy-actions"><button type="button" id="buddy-next">给点提示</button><button type="button" id="buddy-speak">朗读</button><button type="button" id="buddy-hide" aria-label="收起吉伊的提示" aria-controls="buddy-bubble">收起</button></div></div>
+      <button type="button" class="buddy-character" id="buddy-character" aria-label="和吉伊说句话" aria-expanded="true" aria-controls="buddy-bubble"><img src="assets/study-buddy-cutout.png" width="90" height="96" alt="吉伊"></button>
+    </section>
+    <div class="sidebar-bottom"><div class="progress-copy"><span>已标记看过</span><strong id="progress-text">0 / 36</strong></div><div class="progress-track"><span id="progress-bar"></span></div><p>只记录你手动标记的阅读状态，不代表掌握。</p></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><button class="menu-button" id="menu" aria-label="展开目录">☰</button><span>学习工作台 <span class="crumb">/ Reference Materials</span></span><div class="top-actions"><button id="overview">36题总览</button><button id="source-top">原始PDF ↗</button><button id="print" class="quiet">打印本题</button></div></header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer">独立学习推导 · 非官方答案 · 不联网请求模型 · 不用于投资建议或课程作业提交<br>原题说明：本资料是补充练习，无需提交，且不提供官方答案。所有额外假设均单独标注。</footer>
+  </div>
+  <dialog id="source-dialog"><div class="dialog-bar"><strong id="source-title">原题对照</strong><button id="close-source" aria-label="关闭原题">关闭 ×</button></div><div id="source-pages"></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

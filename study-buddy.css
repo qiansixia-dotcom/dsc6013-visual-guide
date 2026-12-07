@@ -1,0 +1,26 @@
+.study-buddy { position: relative; flex-shrink: 0; margin-top: 12px; min-height: 92px; display: flex; align-items: flex-end; gap: 5px; }
+.brand-mark { background: #edf3df; overflow: hidden; }
+.brand-mark img { display: block; width: 39px; height: 39px; object-fit: contain; }
+#close-sidebar { display: none; }
+.overview-hero { position: relative; padding-right: 195px; min-height: 210px; }
+.overview-hero::after { content: ''; position: absolute; width: 168px; height: 168px; right: 5px; top: 22px; background: url('assets/study-buddy-cutout.png') center / contain no-repeat; filter: drop-shadow(0 5px 0 #dce5c7); transform: rotate(4deg); }
+.buddy-bubble { position: relative; flex: 1; min-width: 0; background: #fffdf3; color: #405446; padding: 11px 12px; border: 1px solid #d8e4c8; border-radius: 15px 15px 3px 15px; box-shadow: 0 3px 0 #00000012; }
+.buddy-bubble b { font-size: 11px; color: #526b3f; }
+.buddy-bubble p { margin: 5px 0 8px; font-size: 11px; line-height: 1.8; overflow-wrap: anywhere; }
+.buddy-actions { display: flex; gap: 5px; flex-wrap: wrap; }
+.buddy-actions button { padding: 3px 5px; font-size: 10px; border-radius: 7px; background: #f4f6ea; color: #49613d; border-color: #d9e2cc; }
+.buddy-character { flex-shrink: 0; width: 72px; padding: 0; background: none; border: 0; line-height: 0; border-radius: 15px; }
+.buddy-character:hover { background: none; transform: rotate(-4deg); }
+.buddy-character img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 2px #0002); }
+.study-buddy.is-collapsed { min-height: 72px; justify-content: flex-end; }
+.study-buddy.is-collapsed .buddy-bubble { display: none; }
+@media (max-width: 1180px) { .buddy-character { width: 57px; } .buddy-bubble { padding: 9px; } }
+@media (max-width: 720px) {
+  .study-buddy { min-height: 84px; }
+  .buddy-character { width: 68px; }
+  #close-sidebar { display: block; position: absolute; right: 5px; top: 4px; padding: 0 7px; background: transparent; color: #e6efdc; font-size: 19px; border: 0; }
+  .overview-hero { padding-right: 0; min-height: 0; }
+  .overview-hero::after { position: static; display: block; width: 96px; height: 96px; margin: 10px auto 0; }
+}
+@media (prefers-reduced-motion: reduce) { .buddy-character { transition: none; } .buddy-character:hover { transform: none; } }
+@media print { .study-buddy, .overview-hero::after, #close-sidebar { display: none; } .overview-hero { padding-right: 0; } }
